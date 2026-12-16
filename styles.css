@@ -415,3 +415,58 @@ html.js .reveal.is-visible{opacity:1;transform:none}
 }
 
 .is-locked{overflow:hidden}
+
+/* ================= Тёмная тема ================= */
+:root{
+  --paper:#0E1310;
+  --paper-2:#111814;
+  --paper-3:#161F19;
+  --ink:#F2F3EE;
+  --ink-soft:#A6B2A8;
+  --line:rgba(242,243,238,.14);
+  --line-strong:rgba(242,243,238,.30);
+  --green:#8BD8B0;
+  --light:#F2F3EE;
+  --light-soft:rgba(242,243,238,.66);
+}
+body{
+  color:var(--ink);background-color:var(--paper);
+  background-image:
+    linear-gradient(rgba(242,243,238,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(242,243,238,.045) 1px,transparent 1px);
+}
+::selection{background:var(--accent);color:#121A16}
+.site-header{background:rgba(14,19,16,.82)}
+.site-header.is-scrolled{border-bottom-color:var(--line);background:rgba(14,19,16,.94)}
+.hero::before{
+  background:radial-gradient(640px 420px at 86% 8%,rgba(255,90,42,.20),transparent 68%),
+             radial-gradient(520px 380px at 6% 92%,rgba(30,107,82,.24),transparent 70%);
+}
+.portrait{background:#F2F3EE;border-color:#F2F3EE}
+.ticker{background:var(--accent);color:#121A16;border-color:var(--accent)}
+.ticker__track span::after{background:#121A16}
+.section--projects{background:linear-gradient(180deg,#0E1310 0%,#111914 100%)}
+.project__tag{color:#121A16}
+.tags li{background:rgba(242,243,238,.06)}
+.shot__open{background:var(--paper-3)}
+.section--contact{background:#090D0A;color:#F2F3EE}
+.contact-list__link{color:#F2F3EE}
+.qr img{background:#F2F3EE}
+.form{background:#131B16;color:var(--ink);border:1px solid rgba(242,243,238,.22)}
+.field input,.field textarea{background:#0B100D;color:#F2F3EE;border-color:rgba(242,243,238,.28)}
+.field input::placeholder,.field textarea::placeholder{color:rgba(242,243,238,.42)}
+.field input:hover,.field textarea:hover{border-color:#F2F3EE}
+.field input:focus,.field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,90,42,.38)}
+.field.has-error input,.field.has-error textarea{border-color:#FF8E72;box-shadow:0 0 0 3px rgba(255,110,80,.22)}
+.field__err{color:#FF9A80}
+.form__status{color:#8BD8B0}
+.form__status.is-error{color:#FF9A80}
+.site-footer{background:#090D0A;border-top:1px solid rgba(242,243,238,.14)}
+.socials a{color:#F2F3EE}
+.socials a:hover{background:var(--accent);color:#121A16;border-color:var(--accent)}
+.lightbox__inner{background:#0C110E;border:1px solid rgba(242,243,238,.22)}
+.lightbox__close{color:#121A16;border-color:#121A16}
+
+/* тёмная тема: заголовок контактного блока и подвал */
+.section__title--light{color:#F2F3EE}
+.site-footer{color:#F2F3EE}
