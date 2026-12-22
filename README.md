@@ -27,3 +27,10 @@
 
 - **MakBush** — калькулятор коммерческих предложений и конструктор СТМ: Python, FastAPI, HTML/CSS/JS, Google Sheets API, PDF-генерация.
 - **Chessigma** — десктопный офлайн-анализ шахматных партий: Python, Stockfish 17, LM Studio.
+
+## Иконки соцсетей
+
+- VK — официальный знак из [File:VK Logo.svg](https://commons.wikimedia.org/wiki/File:VK_Logo.svg) (Wikimedia Commons, CC0);
+- MAX — официальный знак из [File:Max (app) logo.svg](https://commons.wikimedia.org/wiki/File:Max_(app)_logo.svg) (Wikimedia Commons).
+
+Иконки встроены инлайновыми SVG в цвет темы (монохромная чёрно-белая палитра сайта).
